@@ -61,24 +61,24 @@
     "zod": "^4.6.7"
   },
   "devDependencies": {
-    "@capacitor/cli": "^8.5.3",
+    "@capacitor/cli": "^8.6.3",
     "@tailwindcss/postcss": "^4",
-    "@types/node": "^26.6.5",
-    "@types/react": "^19.3.0",
+    "@types/node": "^26.6.11",
+    "@types/react": "^19.3.3",
     "@types/react-dom": "^19",
     "braces": "file:vendor/braces-patched",
     "csv-parse": "^7.0.2",
     "deepmerge": "file:vendor/deepmerge-patched",
     "eslint": "^10",
-    "eslint-config-next": "^16.4.2",
+    "eslint-config-next": "^16.4.6",
     "minimatch": "file:vendor/minimatch-compat",
-    "playwright-core": "^1.64.1",
-    "shadcn": "^4.21.5",
+    "playwright-core": "^1.65.1",
+    "shadcn": "^4.23.1",
     "tailwindcss": "^4",
     "tsx": "^4.23.15",
     "typescript": "^5.9.3",
-    "vitest": "^5.0.5",
-    "wrangler": "^4.151.0"
+    "vitest": "^5.1.2",
+    "wrangler": "^4.168.0"
   },
   "allowScripts": {
     "esbuild": true,
