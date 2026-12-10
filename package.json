@@ -90,7 +90,7 @@
   "overrides": {
     "braces": "$braces",
     "deepmerge": "$deepmerge",
-    "glob": "^14.0.3",
+    "glob": "^14.0.9",
     "minimatch": "$minimatch",
     "undici": "^7.30.1",
     "xcode": {
